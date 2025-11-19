@@ -1,0 +1,13 @@
+# Bytecode / cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Local data + secrets
+.secrets.json
+catcam/data/
+catcam/__pycache__/
+
